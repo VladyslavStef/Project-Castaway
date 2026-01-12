@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castaway</title>
+    <script src="/Castaway/JS/script.js"></script>
+    <link rel="stylesheet" href="/Castaway/CSS/normalize.css">
+    <link rel="stylesheet" href="/Castaway/CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header__wrapper wrapper">
+            <a href="#" class="header__link logo">
+                <img src="/Castaway/IMG/logo.svg">
+            </a>
+            <nav class="navbar">
+                <ul class="navbar__list">
+                    <li class="navbar__item"><a href="#" class="navbar__link navbar__link--highlited">Home</a></li>
+                    <li class="navbar__item"><a href="#" class="navbar__link">Episodes</a></li>
+                    <li class="navbar__item"><a href="#" class="navbar__link">About</a></li>
+                    <li class="navbar__item"><a href="#" class="navbar__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div> 
+        <section class="hero">
+            <img src="/Castaway/IMG/decor_vector.svg" alt="hero-decorative--vector" class="hero__decorative--vector">
+            <div class="hero__wrapper">
+                <div class="hero__right right">
+                    <img src="/Castaway/IMG/hero_img.svg" alt="hero" class="right__image">
+                </div>
+                <div class="hero__left left">
+                    <div class="left__slogan">
+                        <span class="left__text">Take your podcast to the next</span>
+                        <span class="left__text hero__text--highlighted">level</span>
+                    </div>
+                    <div class="left__icons">
+                        <span class="left__microtext">Listen on</span>
+                        <div class="left__icon--list">
+                            <img src="/Castaway/IMG/listen_on0.svg" class="left__icon">
+                            <img src="/Castaway/IMG/listen_on1.svg" class="left__icon">
+                            <img src="/Castaway/IMG/listen_on2.svg" class="left__icon">
+                            <img src="/Castaway/IMG/listen_on3.svg" class="left__icon">
+                            <img src="/Castaway/IMG/listen_on4.svg" class="left__icon">    
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+    <main class="main">
+        <section class="episodes">
+            <div class="episodes__wrapper">
+                <div class="episodes__top">
+                    <h2 class="episodes__title title">Latest Episodes</h2>
+                    <button class="episodes__button card__view-button ">View all episodes</button>
+                </div>
+                <div class="episodes__cards">
+                    <article class="episodes__card card">
+                        <img src="/Castaway/IMG/episodes1.svg" alt="card-image" class="card__image">
+                        <div class="card__content content">
+                            <button class="card__top-button">Gear</button>
+                            <span class="card__top-text text">Episode 3</span>
+                            <h2 class="card__title">Should you get outboard audio gear?</h2>
+                            <span class="card__text">Is hardware really worth it when it comes to podcasting? The answer is...it depends. Here’s our reasons on why you might want to consider picking something up.</span>
+                            <button class="card__view-button">View Episode Details</button>
+                        </div>   
+                    </article>
+                    
+                    <article class="episodes__card card">
+                        <img src="/Castaway/IMG/episodes2.svg" alt="card-image" class="card__image">
+                        <div class="card__content content">
+                            <button class="card__top-button card__top-button--wider">Tips & Tricks</button>
+                            <span class="card__top-text text">Episode 2</span>
+                            <h2 class="card__title">Mic tricks to take you to the next level</h2>
+                            <span class="card__text">Stop rolling with those default settings on your mic. These small tweaks will take you from sounding good to great.</span>
+                            <button class="card__view-button">View Episode Details</button>
+                        </div>
+                    </article>
+                    
+                    <article class="episodes__card card">
+                        <img src="/Castaway/IMG/episodes3.svg" alt="card-image" class="card__image">
+                        <div class="card__content content">
+                            <button class="card__top-button">Gear</button>
+                            <span class="card__top-text text">Episode 1</span>
+                            <h2 class="card__title">The best microphone under $200</h2>
+                            <span class="card__text">With so many microphones on the market, how are you supposed to know what’s the best? Take a look at our top picks.</span>
+                            <button class="card__view-button">View Episode Details</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="authors">
+            <div class="authors__wrapper">
+                <div class="authors__content">
+                    <button class="authors__arrow"><img src="/Castaway/IMG/arrow.png" alt="arrow" class="authors__arrow-img"></button>
+                    <span class="authors__top-text text">Meet your host</span>
+                    <h2 class="authors__title title">Jacob Paulaner</h2>
+                    <span class="authors__text card__text">Jacob has a background in audio engineering, and has been podcasting since the early days.</span>
+                    <span class="authors__text card__text">He’s here to help you level up your game by sharing everything he’s learned along the way.</span>
+                </div>
+                <img src="/Castaway/IMG/host_img.svg" alt="host-image" class="authors__image">
+            </div>
+        </section>
+        <section class="subscribe">
+            <img src="/Castaway/IMG/decor_vector_sub.svg" alt="decorative-vector" class="subscribe__decorative--vector">
+            <div class="subscribe__wrapper">
+                <div class="subscribe__titles">
+                    <span class="subscribe__text">Email Newsletter</span>
+                    <h2 class="subscribe__title title">Subscribe for upadtes</h2>
+                </div>
+                <div class="subscribe__forms">
+                    <form action="#" class="subscribe__form form">
+                        <input type="name" class="subscribe__form-input" placeholder="Name">
+                    </form>
+                    <form action="#" class="subscribe__form form">
+                        <input type="email" class="subscribe__form-input" placeholder="Email">
+                    </form>
+                    <button type="submit" class="subscribe__button card__view-button">Submit</button>
+                </div>
+            </div>
+        </section>
+        <section class="reviews">
+            <div class="reviews__wrapper wrapper">
+                <article class="rewiews__card">
+                    <div class="div__reviews--stars">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                    </div>
+                    <span class="reviews__text">I can’t recommend this podcast enough</span>
+                    <span class="reviews__author card__text">Betty Lacey</span>
+                </article>
+                 <article class="rewiews__card">
+                    <div class="div__reviews--stars">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                    </div>
+                    <span class="reviews__text">Jacob is the best in the business</span>
+                    <span class="rewiews__author card__text">Adam Driver</span>
+                </article>
+                 <article class="rewiews__card">
+                    <div class="div__reviews--stars">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                    </div>
+                    <span class="reviews__text">A wealth of audio knowledge</span>
+                    <span class="rewiews__author card__text">Marcus Brown</span>
+                </article>
+                 <article class="rewiews__card">
+                    <div class="div__reviews--stars">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                    </div>
+                    <span class="reviews__text">Every episode is a gem!</span>
+                    <span class="reviews__author card__text">Jessica Knowl</span>
+                </article>
+                 <article class="rewiews__card">
+                    <div class="div__reviews--stars">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                    </div>
+                    <span class="reviews__text">Whoa whoa, let me take some notes!</span>
+                    <span class="reviews__author card__text">Scott Adams</span>
+                </article>
+                 <article class="rewiews__card">
+                    <div class="div__reviews--stars">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                        <img src="/Castaway/IMG/star.svg" alt="star-icon" class="reviews__star">
+                    </div>
+                    <span class="reviews__text">I’ve upped my game considerably since I started listening</span>
+                    <span class="reviews__author card__text">Steven Blast</span>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__wrapper">
+            <div class="footer__social">
+                <a href="#" class="footer__link logo">
+                    <img src="/Castaway/IMG/logo.svg">
+                </a>
+                <div class="footer__icons">
+                    <img src="/Castaway/IMG/inst_icon.svg" alt="social-icon" class="footer__icon">
+                    <img src="/Castaway/IMG/twit_icon.svg" alt="social-icon" class="footer__icon">
+                    <img src="/Castaway/IMG/faceb_icon.svg" alt="social-icon" class="footer__icon">
+                </div>
+            </div>
+            <div class="footer__links">
+                <ul class="footer__link--list">
+                    <li><a href="#" class="footer__link text">Home</a></li>
+                    <li><a href="#" class="footer__link text">About</a></li>
+                    <li><a href="#" class="footer__link text">Episodes</a></li>
+                    <li><a href="#" class="footer__link text">Contact</a></li>
+                </ul>
+                <ul class="footer__link--list">
+                    <li><a href="#" class="footer__link text">Style Guide</a></li>
+                    <li><a href="#" class="footer__link text">Instructions</a></li>
+                    <li><a href="#" class="footer__link text">Changelog</a></li>
+                    <li><a href="#" class="footer__link text">Credit</a></li>
+                    <li><a href="#" class="footer__link text">Powered by Webflow</a></li>
+                    <li><a href="#" class="footer__link text">Licenses</a></li>
+                </ul>
+            </div>
+            <ul class="left__icon--list">
+                    <li><img src="/Castaway/IMG/listen_on0.svg" class="left__icon"></li>
+                    <li><img src="/Castaway/IMG/listen_on1.svg" class="left__icon"></li>
+                    <li><img src="/Castaway/IMG/listen_on2.svg" class="left__icon"></li>
+                    <li><img src="/Castaway/IMG/listen_on3.svg" class="left__icon"></li>
+                    <li><img src="/Castaway/IMG/listen_on4.svg" class="left__icon"></li>    
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
